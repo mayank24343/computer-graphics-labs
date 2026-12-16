@@ -1,0 +1,7 @@
+﻿build/
+*.o
+*.out
+imgui.ini
+.DS_Store
+*Zone.Identifier
+__MACOSX/
