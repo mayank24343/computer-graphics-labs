@@ -1,6 +1,6 @@
 # Computer Graphics Lab Archive (CSE 333 IIIT Delhi)
 
-An archive of C++ and OpenGL/GLSL laboratory assignments completed during the Fall 2026 Computer Graphics course.
+An archive of C++ and OpenGL/GLSL laboratory assignments completed during the Monsoon 2026 Computer Graphics course.
 
 ## Labs
 
